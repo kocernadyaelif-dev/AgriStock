@@ -1,0 +1,12 @@
+build/
+build-cmake/
+*.exe
+*.o
+*.obj
+.vscode/
+.idea/
+data/*.txt
+data/*.tmp
+data/*.bak
+Thumbs.db
+.DS_Store
